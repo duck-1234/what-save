@@ -1,0 +1,16 @@
+var gw = display_get_gui_width();
+var gh = display_get_gui_height();
+var bx = (gw - button_w) * 0.5;
+var by = gh * 0.78;
+draw_set_font(-1);
+draw_set_halign(fa_center);
+draw_set_valign(fa_middle);
+draw_set_alpha(0.86);
+draw_set_color(button_hover ? make_color_rgb(255, 181, 92) : make_color_rgb(8, 17, 27));
+draw_rectangle(bx, by, bx + button_w, by + button_h, false);
+draw_set_alpha(1);
+draw_set_color(button_hover ? make_color_rgb(15, 25, 34) : make_color_rgb(100, 220, 232));
+draw_text(bx + button_w * 0.5, by + button_h * 0.5, "BEGIN RESCUE");
+draw_set_halign(fa_left);
+draw_set_valign(fa_top);
+draw_set_color(c_white);

@@ -1,0 +1,1 @@
+if(is_broken)return;draw_self();if(crumble_timer>15){draw_set_color(make_color_rgb(20,20,24));var sx=crumble_timer/7;draw_line(x+34,y+2,x+34+sx,y+14);draw_line(x+34+sx,y+14,x+44+sx,y+24);draw_line(x+84,y+2,x+80-sx,y+12);}draw_set_color(c_white);

@@ -1,0 +1,1 @@
+draw_self();var r=clamp(hp/hp_max,0,1);draw_set_color(make_color_rgb(24,27,33));draw_rectangle(x-30,y-48,x+30,y-41,false);draw_set_color(make_color_rgb(40,220,255));draw_rectangle(x-30,y-48,x-30+60*r,y-41,false);draw_set_color(c_white);

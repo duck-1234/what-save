@@ -1,0 +1,1 @@
+hp_max=72; hp=hp_max; base_x=x; base_y=y; phase=irandom(200); move_speed=0.72; move_dir=choose(-1,1); patrol_range=155; attack_wait=45+irandom(45); contact_wait=0; image_speed=0.15; image_xscale=0.62; image_yscale=0.62;

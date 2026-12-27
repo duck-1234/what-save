@@ -1,0 +1,2 @@
+if(variable_instance_exists(id,"gust_active") && gust_active){draw_set_alpha(0.22);draw_set_color(make_color_rgb(176,185,192));for(var i=0;i<4;i++){var yy=y-40+i*25;var off=(current_time/6+i*45) mod 190;draw_line_width(x-145+off,yy,x-60+off,yy,3);}draw_set_alpha(1);draw_set_color(make_color_rgb(255,194,120));draw_set_halign(fa_center);draw_text(x,y-78,"ASH GUST");draw_set_halign(fa_left);}else{draw_set_color(make_color_rgb(128,139,148));draw_set_halign(fa_center);draw_text(x,y-78,"ASH SHELTER");draw_set_halign(fa_left);}draw_set_color(c_white);
+

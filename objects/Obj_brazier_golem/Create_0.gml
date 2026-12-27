@@ -1,0 +1,16 @@
+hp_max = 180;
+hp = hp_max;
+start_x = x;
+patrol_range = 95;
+move_speed = 1.1;
+move_dir = -1;
+contact_wait = 0;
+boss_state = 0; // 0 patrol, 1 blink warning, 2 dash, 3 recover
+state_timer = 75;
+dash_dir = -1;
+dash_speed = 15;
+score_given = false;
+image_speed = 0;
+image_index = 0;
+image_alpha = 1;
+image_blend = c_white;
